@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+out/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Swift
+.build/
+.swiftpm/
+Package.resolved
+
+# Rust
+target/
+
+# Move
+build/
+
+# Export artifacts
+export/
+*.zip
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Walrus
+ws-resources.json

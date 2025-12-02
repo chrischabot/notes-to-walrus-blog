@@ -1,0 +1,10 @@
+
+  com.apple.developer.applesignin                                             
+                                                                              
+          Default                                                             
+                                                                              
+      com.apple.security.app-sandbox                                          
+                                                                              
+      keychain-access-groups                                                  
+                                                                              
+          $(AppIdentifierPrefix)com.chrischabot.notespublisher

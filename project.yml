@@ -1,0 +1,57 @@
+name: NotesPublisher
+options:
+  bundleIdPrefix: com.chrischabot
+  deploymentTarget:
+    macOS: "14.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  NotesPublisher:
+    type: application
+    platform: macOS
+    sources:
+      - Shared
+      - macOS
+    resources:
+      - path: Resources/Assets.xcassets
+        buildPhase: resources
+    postCompileScripts:
+      - name: "Copy CLI Resources"
+        script: |
+          mkdir -p "${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}"
+          cp -R "${SRCROOT}/Resources/CLI" "${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/"
+        basedOnDependencyAnalysis: false
+    entitlements:
+      path: macOS/NotesPublisher.entitlements
+    info:
+      path: macOS/Info.plist
+      properties:
+        CFBundleDisplayName: Notes Publisher
+        CFBundleIdentifier: com.chrischabot.notespublisher
+        NSAppleEventsUsageDescription: Notes Publisher needs access to Apple Notes to read and publish your notes.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.chrischabot.notespublisher
+        PRODUCT_NAME: Notes Publisher
+        INFOPLIST_FILE: macOS/Info.plist
+        CODE_SIGN_ENTITLEMENTS: macOS/NotesPublisher.entitlements
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+    preBuildScripts:
+      - name: "Download CLI Binaries (if needed)"
+        script: |
+          if [ ! -d "${SRCROOT}/Resources/CLI/bin" ]; then
+            echo "CLI binaries not found, please run: ./Scripts/download_binaries.sh"
+          fi
+        basedOnDependencyAnalysis: false
+        showEnvVars: false
+    postBuildScripts:
+      - name: "Sign CLI Binaries"
+        script: |
+          "${SRCROOT}/Scripts/sign_binaries.sh"
+        basedOnDependencyAnalysis: false
+        showEnvVars: false

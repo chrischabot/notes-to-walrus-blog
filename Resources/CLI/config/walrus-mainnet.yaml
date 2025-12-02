@@ -1,0 +1,16 @@
+# Walrus mainnet configuration
+# TODO: Update with mainnet values when available
+system_object: ""
+staking_object: ""
+exchange_objects: []
+epochs_ahead: 2
+
+rpc:
+  url: "https://fullnode.mainnet.sui.io:443"
+
+wal:
+  package: ""
+  exchange_ids: []
+
+aggregator: "https://aggregator.walrus.space"
+publisher: "https://publisher.walrus.space"

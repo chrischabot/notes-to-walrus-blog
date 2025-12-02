@@ -1,0 +1,32 @@
+
+  CFBundleExecutable                                                          
+      NotesPublisher                                                          
+      CFBundleIdentifier                                                      
+      com.notesblog.publisher                                                 
+      CFBundleName                                                            
+      Notes Publisher                                                         
+      CFBundlePackageType                                                     
+      APPL                                                                    
+      CFBundleShortVersionString                                              
+      1.0                                                                     
+      CFBundleVersion                                                         
+      1                                                                       
+      LSMinimumSystemVersion                                                  
+      14.0                                                                    
+      NSHighResolutionCapable                                                 
+                                                                              
+      CFBundleURLTypes                                                        
+                                                                              
+                                                                              
+              CFBundleURLSchemes                                              
+                                                                              
+                  notesblog                                                   
+                                                                              
+                                                                              
+                                                                              
+      LSApplicationQueriesSchemes                                             
+                                                                              
+          slush                                                               
+                                                                              
+      NSAppleEventsUsageDescription                                           
+      Notes Publisher needs access to Apple Notes to export your blog posts.

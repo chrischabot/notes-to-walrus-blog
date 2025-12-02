@@ -1,0 +1,23 @@
+Notes Publisher includes the following third-party components:
+
+1. site-builder (Walrus Sites CLI)
+   Copyright 2024 Mysten Labs, Inc.
+   Licensed under Apache License 2.0
+
+2. walrus (Walrus CLI)
+   Copyright 2024 Mysten Labs, Inc.
+   Licensed under Apache License 2.0
+
+3. sui (Sui CLI)
+   Copyright 2024 Mysten Labs, Inc.
+   Licensed under Apache License 2.0
+
+4. Node.js
+   Copyright Node.js contributors
+   Licensed under MIT License
+
+5. Astro
+   Copyright 2021 Fred K. Schott
+   Licensed under MIT License
+
+See individual license files for full terms.

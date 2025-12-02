@@ -1,0 +1,31 @@
+{
+  "name": "walrus-sites-sdk",
+  "version": "1.0.0",
+  "description": "Walrus Sites SDK - Full CLI parity implementation for Notes Publisher",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "walrus-sites-sdk": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.16.0",
+    "@noble/hashes": "^1.4.0",
+    "minimatch": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
