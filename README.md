@@ -100,6 +100,10 @@ Further reading in this repository:
 
 The [Sui documentation](https://docs.sui.io/) covers the chain itself.
 
+## Project background
+
+- [Notes Publisher project overview](https://chabot.dev/projects/#notes-to-walrus-blog) on Chris Chabot’s site.
+
 ## License
 
 MIT.
